@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>노래 학습 파일 — 한말톡 한국어</title>
   <meta name="description" content="한말톡 한국어 교재의 노래 학습 MP3 파일을 다운로드하세요.">
+  <script defer src="/_vercel/insights/script.js"></script>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
   <script>
@@ -177,5 +178,18 @@
     </div>
   </footer>
 
+
+  <script>
+    // 다운로드 이벤트 추적 (Vercel Analytics)
+    document.querySelectorAll('a[download]').forEach(function(link) {
+      link.addEventListener('click', function() {
+        const href = this.getAttribute('href');
+        const chapter = href.match(/([0-9]+장)/)?.[1] || href;
+        if (window.va) {
+          window.va('event', { name: 'song_download', data: { chapter: chapter } });
+        }
+      });
+    });
+  </script>
 </body>
 </html>
