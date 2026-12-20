@@ -5,7 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>노래 학습 파일 — 한말톡 한국어</title>
   <meta name="description" content="한말톡 한국어 교재의 노래 학습 MP3 파일을 다운로드하세요.">
-  <script defer src="/_vercel/insights/script.js"></script>
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JVR7ZS9CGS"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JVR7ZS9CGS');
+  </script>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
   <script>
@@ -185,9 +192,7 @@
       link.addEventListener('click', function() {
         const href = this.getAttribute('href');
         const chapter = href.match(/([0-9]+장)/)?.[1] || href;
-        if (window.va) {
-          window.va('event', { name: 'song_download', data: { chapter: chapter } });
-        }
+        gtag('event', 'song_download', { chapter: chapter });
       });
     });
   </script>
