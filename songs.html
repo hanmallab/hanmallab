@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>노래 학습 파일 — 한말톡 한국어</title>
+  <meta name="description" content="한말톡 한국어 교재의 노래 학습 MP3 파일을 다운로드하세요.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Pretendard', '-apple-system', 'BlinkMacSystemFont', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            ink:    '#0A0A0A',
+            muted:  '#666666',
+            border: '#E5E5E5',
+            surface:'#F7F7F7',
+          },
+        }
+      }
+    }
+  </script>
+  <style>
+    * { font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, sans-serif; }
+
+    .download-btn {
+      background: #0A0A0A;
+      color: #fff;
+      border-radius: 6px;
+      padding: 8px 20px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: opacity 0.15s, transform 0.15s;
+      white-space: nowrap;
+    }
+    .download-btn:hover  { opacity: 0.75; transform: scale(1.02); }
+    .download-btn:active { transform: scale(0.98); }
+
+    .song-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 20px 0;
+      border-bottom: 1px solid #E5E5E5;
+    }
+    .song-row:last-child { border-bottom: none; }
+  </style>
+</head>
+<body class="bg-white text-ink">
+
+  <!-- 네비게이션 -->
+  <nav class="sticky top-0 z-50 bg-white border-b border-border">
+    <div class="max-w-4xl mx-auto px-6 h-14 flex items-center justify-between">
+      <a href="/" class="text-sm font-bold tracking-tight">HANMALLAB</a>
+      <a href="/" class="text-sm text-muted hover:text-ink transition-colors">← 홈으로</a>
+    </div>
+  </nav>
+
+  <!-- 헤더 -->
+  <header class="max-w-4xl mx-auto px-6 pt-16 pb-10 border-b border-border">
+    <p class="text-sm text-muted mb-2 font-medium">한말톡 한국어</p>
+    <h1 class="text-2xl font-bold mb-3">노래 학습 파일</h1>
+    <p class="text-muted text-sm leading-relaxed">
+      교재에 수록된 노래 MP3 파일입니다.<br>
+      각 장의 파일을 다운로드하여 학습에 활용하세요.
+    </p>
+  </header>
+
+  <!-- 파일 목록 -->
+  <main class="max-w-4xl mx-auto px-6 py-10">
+    <div>
+
+      <div class="song-row">
+        <div>
+          <span class="text-xs font-semibold text-muted uppercase tracking-wider">1장</span>
+          <p class="mt-0.5 font-medium">선생님, 아파요, 도와주세요</p>
+        </div>
+        <a href="./노래/1장 — 선생님, 아파요, 도와주세요.mp3" download class="download-btn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          다운로드
+        </a>
+      </div>
+
+      <div class="song-row">
+        <div>
+          <span class="text-xs font-semibold text-muted uppercase tracking-wider">2장</span>
+          <p class="mt-0.5 font-medium">밥, 물, 화장실</p>
+        </div>
+        <a href="./노래/2장 — 밥, 물, 화장실.mp3" download class="download-btn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          다운로드
+        </a>
+      </div>
+
+      <div class="song-row">
+        <div>
+          <span class="text-xs font-semibold text-muted uppercase tracking-wider">3장</span>
+          <p class="mt-0.5 font-medium">안 돼요, 뛰지 마세요, 네, 아니요</p>
+        </div>
+        <a href="./노래/3장 — 안 돼요, 뛰지 마세요, 네, 아니요.mp3" download class="download-btn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          다운로드
+        </a>
+      </div>
+
+      <div class="song-row">
+        <div>
+          <span class="text-xs font-semibold text-muted uppercase tracking-wider">4장</span>
+          <p class="mt-0.5 font-medium">더워요, 추워요</p>
+        </div>
+        <a href="./노래/4장 — 더워요, 추워요.mp3" download class="download-btn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          다운로드
+        </a>
+      </div>
+
+      <div class="song-row">
+        <div>
+          <span class="text-xs font-semibold text-muted uppercase tracking-wider">5장</span>
+          <p class="mt-0.5 font-medium">수업 시작, 수업 끝, 좋아요, 싫어요</p>
+        </div>
+        <a href="./노래/5장 — 수업 시작, 수업 끝, 좋아요, 싫어요.mp3" download class="download-btn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          다운로드
+        </a>
+      </div>
+
+      <div class="song-row">
+        <div>
+          <span class="text-xs font-semibold text-muted uppercase tracking-wider">6장</span>
+          <p class="mt-0.5 font-medium">자리, 가요</p>
+        </div>
+        <a href="./노래/6장 — 자리, 가요.mp3" download class="download-btn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          다운로드
+        </a>
+      </div>
+
+      <div class="song-row">
+        <div>
+          <span class="text-xs font-semibold text-muted uppercase tracking-wider">7장</span>
+          <p class="mt-0.5 font-medium">집, 학교, 교실</p>
+        </div>
+        <a href="./노래/7장 — 집, 학교, 교실.mp3" download class="download-btn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          다운로드
+        </a>
+      </div>
+
+      <div class="song-row">
+        <div>
+          <span class="text-xs font-semibold text-muted uppercase tracking-wider">8장</span>
+          <p class="mt-0.5 font-medium">책, 연필, 친구</p>
+        </div>
+        <a href="./노래/8장 — 책, 연필, 친구.mp3" download class="download-btn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          다운로드
+        </a>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- 푸터 -->
+  <footer class="border-t border-border mt-10">
+    <div class="max-w-4xl mx-auto px-6 py-8 text-center text-xs text-muted">
+      © 이주배경한말연구소 · 무단 배포 및 재배포를 금합니다.
+    </div>
+  </footer>
+
+</body>
+</html>
